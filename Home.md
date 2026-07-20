@@ -26,13 +26,13 @@ dotnet add package MarcusMedina.Fluent.Data.Sql
 ```csharp
 using MarcusMedina.Fluent.Data.Sql;
 
-var sql = FluentSql
+var sql = new Sql(DatabaseType.PostgreSQL)
+    .Table("users")
     .Select("name", "age")
-    .From("users")
-    .Where("age", ">", 18)
+    .When("age > 18")
     .OrderBy("name")
     .Build();
-// "SELECT name, age FROM users WHERE age > 18 ORDER BY name"
+// SELECT "name", "age" FROM "users" WHERE age > 18 ORDER BY "name" ASC;
 ```
 
 ## Links
