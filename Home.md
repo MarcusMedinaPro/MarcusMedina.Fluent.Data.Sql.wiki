@@ -18,8 +18,10 @@ dotnet add package MarcusMedina.Fluent.Data.Sql
 - **Professional?** Dynamic query building for data-access layers where a full ORM is more than you need, with parameterisation baked in so SQL injection isn't something you have to remember to prevent.
 
 ## Pages
-- [[Getting Started]]
-- [[API Reference]]
+
+- [Getting Started](Getting-Started) — install and your first SELECT
+- [API Overview](API-Overview) — the full `Sql` method surface
+- [Advanced Usage](Advanced-Usage) — joins, OR chains, and cross-dialect paging
 
 ## Quick Example
 
